@@ -1,0 +1,60 @@
+body {
+  text-align: center;
+  background-color: #283149;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1 {
+  font-size: 5rem;
+  color: #DBEDF3;
+  font-family: "Arvo", cursive;
+  text-shadow: 5px 0 #DA0463;
+  margin-bottom: 50px;
+}
+
+.drum {
+  outline: none;
+  border: 8px solid #404B69;
+  font-size: 4rem;
+  font-family: 'Arvo', cursive;
+  line-height: 2;
+  font-weight: 900;
+  color: #DA0463;
+  text-shadow: 3px 0 #DBEDF3;
+  border-radius: 15px;
+  display: inline-block;
+  width: 140px;
+  height: 140px;
+  text-align: center;
+  margin: 10px;
+  background-color: white;
+  cursor: pointer;
+  box-shadow: 0 8px 0 #404B69; /* 3D effect */
+  transition: all 0.1s;
+}
+
+/* Specific background images as you had them */
+.w { background-image: url('images/crash.png'); background-size: cover; }
+.a { background-image: url('images/kick.png'); background-size: cover; }
+.s { background-image: url('images/snare.png'); background-size: cover; }
+.d { background-image: url('images/tom1.png'); background-size: cover; }
+.j { background-image: url('images/tom2.png'); background-size: cover; }
+.k { background-image: url('images/tom3.png'); background-size: cover; }
+.l { background-image: url('images/tom4.png'); background-size: cover; }
+
+.pressed {
+  box-shadow: 0 2px 0 #404B69;
+  transform: translateY(6px);
+  opacity: 0.7;
+  border-color: #DA0463;
+}
+
+footer {
+  margin-top: 50px;
+  color: #DBEDF3;
+  font-family: sans-serif;
+}
